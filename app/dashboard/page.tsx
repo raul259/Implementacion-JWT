@@ -146,7 +146,7 @@ export default function DashboardPage() {
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
           {[
             { label: "Estado", value: "Activo", color: "#FAF33E" },
-            { label: "Sesión", value: "JWT — 1h", color: "#FF5376" },
+            { label: "Sesión", value: "JWT — 5m", color: "#FF5376" },
             { label: "Acceso", value: "Completo", color: "#F0386B" },
           ].map((item) => (
             <div
@@ -239,7 +239,7 @@ export default function DashboardPage() {
           style={{ backgroundColor: "rgba(34,85,96,0.15)", border: "1px solid rgba(34,85,96,0.3)", color: "#666" }}
         >
           HTTP es un protocolo sin estado — JWT permite mantener la identidad del usuario entre peticiones.
-          El token expira en 1 hora. Al cerrar sesión, se elimina del cliente (no del servidor).
+          El token expira en 5 minutos. Al cerrar sesión, se elimina del cliente (no del servidor).
         </div>
       </main>
     </div>
