@@ -1,7 +1,7 @@
 import jwt from "jsonwebtoken";
 
 const JWT_SECRET = process.env.JWT_SECRET || "jwt-secret-tomates-2024";
-const JWT_EXPIRES_IN = "1h";
+const JWT_EXPIRES_IN = "5m";
 
 const VALID_USER = {
   email: "admin@tomates.com",
